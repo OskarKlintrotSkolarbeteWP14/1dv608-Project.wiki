@@ -99,11 +99,11 @@ Test validation on `script`-tags
 Add proper Todo
 ### Input
 * TC 2.3
-* Enter "Buy tomatoes" as a todo
+* Enter `Buy tomatoes` as a todo
 * Press enter
 
 ### Output
-* "Buy tomatoes" is shown together with a timestamp
+* `Buy tomatoes` is shown together with a timestamp
 
 ## Test case 3.5, Todo
 Test pagination
@@ -112,18 +112,18 @@ Test pagination
 * Add more than five (5) more todos
 
 ### Output
-* The button "Older" should now be available
+* The button `Older` should now be available
 
 ## Test case 3.6, Todo
 Test pagination
 ### Input
 * TC 3.5
-* Press "Older"
+* Press `Older`
 
 ### Output
 * Second pagination page should be shown
-* "Older" button should be disabled 
-* "Newer" button should be available
+* `Older` button should be disabled 
+* `Newer` button should be available
 * `?page=1` should have been added to the url
 
 ## Test case 3.7, Todo
@@ -142,7 +142,7 @@ Remove todo
 Mark todo as done
 ### Input
 * At least one todo
-* Press "Done"
+* Press `Done`
 
 ### Output
 * The todo is strike through
@@ -163,7 +163,7 @@ Edit todo
 ## Test case 4.1, Logout
 Logout
 ### Input
-* Press "logout"
+* Press `logout`
 
 ### Output
 * User should now be logged out
