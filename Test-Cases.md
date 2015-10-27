@@ -26,6 +26,99 @@ Register a new login with correct credentials
 * Press `Register`
 ###Output
 * Page redirects to front page 
-* Message that confirms successful registration displays
+* Message that confirms successful registration is shown
 * Chosen username is pre-filled
 Refreshing the page removes the success message
+
+##Test case 2.1, Login
+Login with empty password
+###Input
+* TC 1.3
+* Press `Login`
+###Output
+* Error message complaining about empty password is shown
+* Username is still pre-filled
+
+##Test case 2.2, Login
+Login with incorrect password
+###Input
+* TC 2.1
+* Fill in incorrect password
+* Press `Login`
+###Output
+* Error message `Wrong name or password` is shown
+
+##Test case 2.3, Login
+Login with correct credentials
+###Input
+* TC 2.2
+* Fill in correct password
+* Press `Login`
+###Output
+* An empty TODO-list is shown and `Older` and `Newer` buttons are disabled
+
+## Test case 3.1, Todo
+Test validation on empty todo
+###Input
+* TC 2.3
+* Press `Add todo`
+### Output
+* Error message is shown
+* Error message disappear when reloading the page
+
+## Test case 3.2, Todo
+Test validation on to long todo
+###Input 
+* TC 2.3
+* Enter todo longer than 55 characters 
+* Press `Add todo`
+### Output
+* Error message is shown
+* Error message disappear when reloading the page
+
+## Test case 3.3, Todo
+Test validation on `script`-tags
+###Input 
+* TC 2.3
+* Enter `<script>alert()</script>` 
+* Press `Add todo`
+### Output
+* Error message is shown
+* Error message disappear when reloading the page
+
+## Test case 3.4, Todo
+Add proper Todo
+### Input
+* TC 2.3
+* Enter "Buy tomatoes" as a todo
+* Press enter
+### Output
+* "Buy tomatoes" is shown together with a timestamp
+
+## Test case 3.5, Todo
+Test pagination
+### Input
+* TC 2.3 or TC 3.4
+* Add more than five (5) more todos
+### Output
+* The button "Older" should now be available
+
+## Test case 3.6, Todo
+Test pagination
+### Input
+* TC 3.5
+* Press "Older"
+### Output
+* Second pagination page should be shown
+* "Older" button should be disabled 
+* "Newer" button should be available
+* `?page=1` should have been added to the url
+
+## Test case 3.7, Todo
+Remove todo
+### Input
+* TC 3.6
+* Press "Remove" on a todo
+* Confirm removing todo
+### Output
+* Todo should have been removed
