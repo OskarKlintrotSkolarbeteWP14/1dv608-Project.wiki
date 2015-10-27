@@ -3,6 +3,7 @@ Register a new login with incorrect credentials
 ### Input
 * Press `Register a new user`
 * Press `Register`
+
 ### Output
 * Error messages complaining about incorrect username and password are shown
 
@@ -13,6 +14,7 @@ Register a new login with existing username and incorrect password
 * Choose `Admin` as username
 * Fill in a password but don't repeat it
 * Press `Register`
+
 ### Output
 * Error messages complaining about existing username and passwords that do not match are shown
 
@@ -24,6 +26,7 @@ Register a new login with correct credentials
 * Choose a password longer that is at least six (6) characters
 * Repeat password
 * Press `Register`
+
 ### Output
 * Page redirects to front page 
 * Message that confirms successful registration is shown
@@ -35,6 +38,7 @@ Login with empty password
 ### Input
 * TC 1.3
 * Press `Login`
+
 ### Output
 * Error message complaining about empty password is shown
 * Username is still pre-filled
@@ -45,6 +49,7 @@ Login with incorrect password
 * TC 2.1
 * Fill in incorrect password
 * Press `Login`
+
 ### Output
 * Error message `Wrong name or password` is shown
 
@@ -54,6 +59,7 @@ Login with correct credentials
 * TC 2.2
 * Fill in correct password
 * Press `Login`
+
 ### Output
 * An empty TODO-list is shown and `Older` and `Newer` buttons are disabled
 
@@ -62,6 +68,7 @@ Test validation on empty todo
 ### Input
 * TC 2.3
 * Press `Add todo`
+
 ### Output
 * Error message is shown
 * Error message disappear when reloading the page
@@ -72,6 +79,7 @@ Test validation on to long todo
 * TC 2.3
 * Enter todo longer than 55 characters 
 * Press `Add todo`
+
 ### Output
 * Error message is shown
 * Error message disappear when reloading the page
@@ -82,6 +90,7 @@ Test validation on `script`-tags
 * TC 2.3
 * Enter `<script>alert()</script>` 
 * Press `Add todo`
+
 ### Output
 * Error message is shown
 * Error message disappear when reloading the page
@@ -92,6 +101,7 @@ Add proper Todo
 * TC 2.3
 * Enter "Buy tomatoes" as a todo
 * Press enter
+
 ### Output
 * "Buy tomatoes" is shown together with a timestamp
 
@@ -100,6 +110,7 @@ Test pagination
 ### Input
 * TC 2.3 or TC 3.4
 * Add more than five (5) more todos
+
 ### Output
 * The button "Older" should now be available
 
@@ -108,6 +119,7 @@ Test pagination
 ### Input
 * TC 3.5
 * Press "Older"
+
 ### Output
 * Second pagination page should be shown
 * "Older" button should be disabled 
@@ -120,5 +132,6 @@ Remove todo
 * TC 3.6
 * Press "Remove" on a todo
 * Confirm removing todo
+
 ### Output
 * Todo should have been removed
