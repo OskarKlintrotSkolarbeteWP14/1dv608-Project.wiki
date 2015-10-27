@@ -167,3 +167,5 @@ Logout
 
 ### Output
 * User should now be logged out
+* Good bye message is shown
+* Good bye message disappears on refreshing the page
