@@ -45,7 +45,7 @@ UC 2 is successful.
 ## Preconditions
 UC 3 is successful. 
 ## Main scenario
-1. User press edit
+1. User wants to edit a todo
 2. System rerender the view and now let's the user edit the todo
 3. User edits todo and saves it
 4. The system updates the todo in the database
@@ -59,7 +59,7 @@ UC 3 is successful.
 ## Preconditions
 UC 3 is successful. 
 ## Main scenario
-1. User press `Done`
+1. User marks a todo as done
 2. System rerender the view and now strike out the todo
 
 ## Alternate scenarios
@@ -68,7 +68,7 @@ UC 3 is successful.
 ## Preconditions
 UC 5 is successful. 
 ## Main scenario
-1. User press `Done`
+1. User want to unmark a todo as done
 2. System rerender the view and now don't strike out the todo
 
 ## Alternate scenarios
@@ -77,11 +77,20 @@ UC 5 is successful.
 ## Preconditions
 UC 3 is successful. 
 ## Main scenario
-1. User press `Remove`
+1. User want to remove a todo
 2. System ask the user to confirm
 3. User confirm
 4. System removes the todo
 
 ## Alternate scenarios
-3a. User don't confirm
+* 3a. User don't confirm
      - i. Rerender todo-list. 
+
+# UC8 Logout
+## Preconditions
+UC2 is successful.
+## Main scenario
+1. User want to log out
+2. System logout user
+
+## Alternate scenarios
