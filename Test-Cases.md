@@ -131,7 +131,39 @@ Remove todo
 ### Input
 * TC 3.6
 * Press "Remove" on a todo
+* Cancel removing todo
+* Press "Remove" on a todo
 * Confirm removing todo
 
 ### Output
 * Todo should have been removed
+
+## Test case 3.8, Todo
+Mark todo as done
+### Input
+* At least one todo
+* Press "Done"
+
+### Output
+* The todo is strike through
+
+## Test case 3.9, Todo
+Edit todo
+### Input
+* At least one todo
+* Press edit on a todo
+* Press cancel
+* Press edit on a todo
+* Write a new description
+* Press save
+ 
+### Output
+* The new description should now be shown
+
+## Test case 4.1, Logout
+Logout
+### Input
+* Press "logout"
+
+### Output
+* User should now be logged out
