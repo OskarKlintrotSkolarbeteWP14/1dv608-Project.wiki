@@ -1,30 +1,30 @@
 ##Test case 1.1, Register new user
 Register a new login with incorrect credentials
-###Input
+### Input
 * Press `Register a new user`
 * Press `Register`
-###Output
+### Output
 * Error messages complaining about incorrect username and password are shown
 
 ##Test case 1.2, Register new user
 Register a new login with existing username and incorrect password
-###Input
+### Input
 * Press `Register a new user`
 * Choose `Admin` as username
 * Fill in a password but don't repeat it
 * Press `Register`
-###Output
+### Output
 * Error messages complaining about existing username and passwords that do not match are shown
 
 ##Test case 1.3, Register new user
 Register a new login with correct credentials
-###Input
+### Input
 * Press `Register a new user`
 * Choose a username that is at least three (3) characters
 * Choose a password longer that is at least six (6) characters
 * Repeat password
 * Press `Register`
-###Output
+### Output
 * Page redirects to front page 
 * Message that confirms successful registration is shown
 * Chosen username is pre-filled
@@ -32,34 +32,34 @@ Refreshing the page removes the success message
 
 ##Test case 2.1, Login
 Login with empty password
-###Input
+### Input
 * TC 1.3
 * Press `Login`
-###Output
+### Output
 * Error message complaining about empty password is shown
 * Username is still pre-filled
 
 ##Test case 2.2, Login
 Login with incorrect password
-###Input
+### Input
 * TC 2.1
 * Fill in incorrect password
 * Press `Login`
-###Output
+### Output
 * Error message `Wrong name or password` is shown
 
 ##Test case 2.3, Login
 Login with correct credentials
-###Input
+### Input
 * TC 2.2
 * Fill in correct password
 * Press `Login`
-###Output
+### Output
 * An empty TODO-list is shown and `Older` and `Newer` buttons are disabled
 
 ## Test case 3.1, Todo
 Test validation on empty todo
-###Input
+### Input
 * TC 2.3
 * Press `Add todo`
 ### Output
@@ -68,7 +68,7 @@ Test validation on empty todo
 
 ## Test case 3.2, Todo
 Test validation on to long todo
-###Input 
+### Input 
 * TC 2.3
 * Enter todo longer than 55 characters 
 * Press `Add todo`
@@ -78,7 +78,7 @@ Test validation on to long todo
 
 ## Test case 3.3, Todo
 Test validation on `script`-tags
-###Input 
+### Input 
 * TC 2.3
 * Enter `<script>alert()</script>` 
 * Press `Add todo`
